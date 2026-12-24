@@ -23,6 +23,11 @@
       "name": "anti-ai-tell",
       "source": { "source": "git-subdir", "url": "MikkoParkkola/anti-ai-tell", "path": "plugins/anti-ai-tell" },
       "description": "Writing discipline that keeps prose from reading as AI-generated: constraints, linter, checklist."
+    },
+    {
+      "name": "nab",
+      "source": { "source": "git-subdir", "url": "MikkoParkkola/nab", "path": "plugin" },
+      "description": "Fetch any web page as clean Markdown, with your own browser sessions where you are signed in: MCP server, skills and a /nab command. Needs Node 18 or later."
     }
   ]
 }
