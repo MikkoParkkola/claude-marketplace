@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "trvl",
-      "source": { "source": "github", "repo": "MikkoParkkola/trvl", "path": "plugin" },
+      "source": { "source": "git-subdir", "url": "MikkoParkkola/trvl", "path": "plugin" },
       "description": "Travel search and planning: flights, hotels, trains, ferries, price alerts. No API keys."
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "anti-ai-tell",
-      "source": { "source": "github", "repo": "MikkoParkkola/anti-ai-tell", "path": "plugins/anti-ai-tell" },
+      "source": { "source": "git-subdir", "url": "MikkoParkkola/anti-ai-tell", "path": "plugins/anti-ai-tell" },
       "description": "Writing discipline that keeps prose from reading as AI-generated: constraints, linter, checklist."
     }
   ]
