@@ -15,3 +15,5 @@ claude plugin install trvl          # or: glyphdown, anti-ai-tell, nab
 | `nab` | Fetch any web page as clean Markdown, with your own browser sessions where you are signed in. Needs Node 18 or later. |
 
 Each plugin lives in its own repo; this marketplace just points at them. More tools: https://github.com/MikkoParkkola
+
+License: the files in this marketplace are [PolyForm Noncommercial 1.0.0](LICENSE). Each plugin has its own license in its own repository.
